@@ -1,5 +1,5 @@
 ## Documentação técnica
 
-### tecnologias utilizadas
+### Tecnologias utilizadas
 
 ### Como levantar um ambiente de testes local
